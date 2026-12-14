@@ -1,0 +1,16 @@
+{
+  "title": "Preferences",
+  "subtitle": "Local preview of language, time zone and error copy",
+  "section.language": "Language and region",
+  "section.display": "Display",
+  "section.errors": "Error message samples",
+  "label.language": "Interface language",
+  "label.timezone": "Time zone",
+  "label.density": "Table density",
+  "density.compact": "Compact",
+  "density.standard": "Standard",
+  "hint.languageSync": "Applies immediately and keeps html lang, the TDesign locale bundle and dayjs in sync",
+  "hint.timezone": "All timestamps use the company default time zone, Asia/Shanghai",
+  "errors.caption": "The copy below comes from the errors namespace and follows the interface language",
+  "saved": "Saved"
+}

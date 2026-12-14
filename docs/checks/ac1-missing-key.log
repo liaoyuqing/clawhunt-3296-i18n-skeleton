@@ -1,0 +1,15 @@
+AC1: delete one key from en-US, then run pnpm i18n:check
+
+$ pnpm i18n:check
+$ node scripts/i18n-check.mjs
+i18n check: 2 languages (en-US, zh-CN), 96 keys, 96 usages
+
+Missing keys: 1
+  - en-US  common:actions.submit  (used in src\pages\SettingsPage.tsx)
+
+Keys not present in every language: 1
+  - common:actions.submit  present in zh-CN  missing in en-US
+
+i18n check failed
+[ELIFECYCLE] Command failed with exit code 1.
+exit code: 1

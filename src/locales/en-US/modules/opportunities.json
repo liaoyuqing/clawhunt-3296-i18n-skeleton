@@ -1,0 +1,11 @@
+{
+  "title": "Opportunities",
+  "subtitle": "{{count}} open opportunities (sample data)",
+  "column.deal": "Opportunity",
+  "column.owner": "Owner",
+  "column.amount": "Estimated amount",
+  "column.status": "Status",
+  "status.negotiating": "Negotiating",
+  "status.won": "Won",
+  "status.closed": "Closed"
+}

@@ -1,0 +1,15 @@
+{
+  "header.product": "会员空间平台",
+  "header.badge": "示例环境",
+  "nav.workbench": "工作台",
+  "nav.members": "会员企业",
+  "nav.opportunities": "资源对接",
+  "nav.settings": "设置",
+  "nav.login": "登录",
+  "footer.note": "示例数据 · 仅用于演示",
+  "footer.version": "内部版本 {{version}}",
+  "language.label": "语言",
+  "language.zhCN": "简体中文",
+  "language.enUS": "English",
+  "sidebar.title": "工作台导航"
+}

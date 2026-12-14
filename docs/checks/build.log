@@ -1,0 +1,26 @@
+vite v5.4.11 building for production...
+transforming...
+✓ 3955 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                          0.40 kB │ gzip:   0.31 kB
+dist/assets/index-CSiwRqKt.css         205.35 kB │ gzip:  22.76 kB
+dist/assets/opportunities-Cqp9SYN5.js    0.26 kB │ gzip:   0.27 kB
+dist/assets/opportunities-DmIAO7QO.js    0.33 kB │ gzip:   0.21 kB
+dist/assets/members-CD4-QbXj.js          0.59 kB │ gzip:   0.45 kB
+dist/assets/members-C0YaVUxt.js          0.71 kB │ gzip:   0.34 kB
+dist/assets/index-C1U4e3DY.js          782.79 kB │ gzip: 238.29 kB
+✓ built in 31.47s
+node : 
+所在位置 行:17 字符: 26
++ Save-Clean 'build.log' { node node_modules/vite/bin/vite.js build }
++                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-m
+anualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+exit code: 0

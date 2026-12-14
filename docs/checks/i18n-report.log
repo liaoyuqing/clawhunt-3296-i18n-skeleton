@@ -1,0 +1,3 @@
+i18n check: 96 keys, 96 usages, ok=true
+report written to docs\checks\i18n-keys.json
+exit code: 0

@@ -1,0 +1,12 @@
+
+ RUN  v2.1.8 <repo>
+
+ ✓ tests/detect.test.ts (6 tests) 12ms
+ ✓ tests/format.test.ts (11 tests) 250ms
+ ✓ tests/app-language.test.tsx (6 tests) 559ms
+
+ Test Files  3 passed (3)
+      Tests  23 passed (23)
+   Start at  10:34:09
+   Duration  27.46s (transform 8.89s, setup 1.94s, collect 20.04s, tests 821ms, environment 4.75s, prepare 811ms)
+exit code: 0

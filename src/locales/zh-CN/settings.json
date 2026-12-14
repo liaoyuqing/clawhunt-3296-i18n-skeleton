@@ -1,0 +1,16 @@
+{
+  "title": "偏好设置",
+  "subtitle": "语言、时区与错误提示文案的本地预览",
+  "section.language": "语言与地区",
+  "section.display": "显示",
+  "section.errors": "错误提示示例",
+  "label.language": "界面语言",
+  "label.timezone": "时区",
+  "label.density": "表格密度",
+  "density.compact": "紧凑",
+  "density.standard": "标准",
+  "hint.languageSync": "切换后立即生效，并同步 html lang、TDesign 组件语言包与 dayjs 语言",
+  "hint.timezone": "所有时间按企业默认时区 Asia/Shanghai 展示",
+  "errors.caption": "以下文案来自 errors 命名空间，随界面语言切换",
+  "saved": "已保存"
+}

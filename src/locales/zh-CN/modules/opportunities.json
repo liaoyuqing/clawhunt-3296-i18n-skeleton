@@ -1,0 +1,11 @@
+{
+  "title": "资源对接",
+  "subtitle": "在库商机 {{count}} 条（示例数据）",
+  "column.deal": "商机",
+  "column.owner": "对接人",
+  "column.amount": "预估金额",
+  "column.status": "状态",
+  "status.negotiating": "对接中",
+  "status.won": "已成交",
+  "status.closed": "已关闭"
+}

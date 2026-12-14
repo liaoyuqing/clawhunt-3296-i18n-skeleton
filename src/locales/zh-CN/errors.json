@@ -1,0 +1,7 @@
+{
+  "network.timeout": "请求超时，请重试",
+  "network.offline": "网络不可用，请检查连接",
+  "auth.expired": "登录已过期，请重新登录",
+  "server.unknown": "服务异常（{{code}}）",
+  "validation.invalid": "输入内容不合法"
+}

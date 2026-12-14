@@ -1,0 +1,7 @@
+{
+  "network.timeout": "Request timed out, please retry",
+  "network.offline": "Network unavailable, check your connection",
+  "auth.expired": "Session expired, please sign in again",
+  "server.unknown": "Service error ({{code}})",
+  "validation.invalid": "The input is not valid"
+}

@@ -1,0 +1,15 @@
+{
+  "header.product": "Member Space Platform",
+  "header.badge": "Demo environment",
+  "nav.workbench": "Workbench",
+  "nav.members": "Members",
+  "nav.opportunities": "Opportunities",
+  "nav.settings": "Settings",
+  "nav.login": "Sign in",
+  "footer.note": "Sample data · demo only",
+  "footer.version": "Internal build {{version}}",
+  "language.label": "Language",
+  "language.zhCN": "简体中文",
+  "language.enUS": "English",
+  "sidebar.title": "Workbench navigation"
+}
